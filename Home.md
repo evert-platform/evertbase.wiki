@@ -8,4 +8,4 @@ Full featured documentation will be developed at a later stage.
 
 Some guidance on getting the application running can be found at the links below:
 * [Installation](https://github.com/evert-platform/evertbase/wiki/Installation)
-* Database Migration
+* [Database Migration](https://github.com/evert-platform/evertbase/wiki/Database-Migration)
