@@ -19,6 +19,6 @@ Once this is completed the project should work if the `requirements.txt` file is
 **NOTE:** This is the recommended method.  
 
 The creation of the environment and installation of dependencies is done in one step using the conda installer.  
-`conda env create --file environment.yml python=3.x`  
+`$ conda env create --file environment.yml python=3.x`  
 
-Again replacing the `x` with 4 or 5 to represent Python 3.4 or 3.5. This will create the environment. All that is left to do is to activate the envirionment using the same commands as shown in the [Pip](#Using-Pip) section.
+Again replacing the `x` with 4 or 5 to represent Python 3.4 or 3.5. This will create the environment. All that is left to do is to activate the environment using the same commands as shown in the [Pip](Installation#Using-Pip) section.
