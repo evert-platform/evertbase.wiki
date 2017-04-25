@@ -1,4 +1,4 @@
 There are 2 ways of installing the project. First of all it is recommended to run the project in its own environment. This will ensure that there are no conflicting modules. The easiest way of doing this is using the [Anaconda](https://www.continuum.io/downloads) distribution of Python. The project is currently tested on Python 3.3 and 3.4. The documentation on managing environments can be found [here](https://conda.io/docs/using/envs.html). The steps are summarized below. It is recommended to use the conda `environment.yml` file. This is the best and fastest method to get the project running. This file will also always be up to date with the modules needed to run the project whereas the `requirements.txt` file is not always up to date.
-* [Pip](### Using-Pip)
+* [Pip](#Using-Pip)
 
 ### Using Pip
