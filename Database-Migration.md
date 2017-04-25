@@ -7,8 +7,8 @@ To properly do migrations follow the following steps:
     `$ python db_manage.py db init`
 2. Create a migration:  
 `$ python db_manage.py db migrate`
-3. Update the database with the migration:
-```$ python db_manage.py db upgrade ```
+3. Update the database with the migration:  
+`$ python db_manage.py db upgrade `
 
 After these commands are executed all the changes will be applied to the database and it should be ready for use.  
 
