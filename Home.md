@@ -7,5 +7,5 @@ The project aims to develop a plugable web environment for the interactive analy
 Full featured documentation will be developed at a later stage.  
 
 Some guidance on getting the application running can be found at the links below:
-* Installation
+* [Installation](https://github.com/evert-platform/evertbase/wiki/Installation)
 * Database Migration
