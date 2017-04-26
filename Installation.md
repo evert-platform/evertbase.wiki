@@ -17,6 +17,8 @@ Once this is completed the project should work if the `requirements.txt` file is
 
 ### Using Conda
 **NOTE:** This is the recommended method.  
+Before creating the environment one must first add the conda-forge channel to the conda installer. This will allow the conda installer to access community supported packages that are not by default added to the anaconda cloud. This allows for much faster downloads and builds than pip. This can be done using the following command:  
+    conda config --add channels conda-forge
 
 The creation of the environment and installation of dependencies is done in one step using the conda installer.  
 `$ conda env create --file environment.yml python=3.x`  
